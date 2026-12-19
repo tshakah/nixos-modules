@@ -25,7 +25,6 @@ in
     pname = name;
     meta.mainProgram = binaryName;
     PRECOMPILED_NIF = true;
-    stripDebug = true;
 
     postBuild =
       if postBuild != null
